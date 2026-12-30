@@ -1,0 +1,10 @@
+streamlit
+borsapy
+yfinance
+pandas
+numpy
+requests
+beautifulsoup4
+pytz
+plotly
+openpyxl
